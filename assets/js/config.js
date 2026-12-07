@@ -5,10 +5,10 @@
 window.SITE_CONFIG = {
   // Número de WhatsApp en formato internacional, SOLO dígitos, sin "+" ni espacios.
   // Ejemplo de formato (no es un número real): 569XXXXXXXX
-  whatsapp: "[NÚMERO DE WHATSAPP]",
+  whatsapp: "56954922608",
 
   // Nombre comercial que aparece en el logo, el pie de página y los mensajes.
-  businessName: "[NOMBRE DE LA EMPRESA]",
+  businessName: "Arriendo de Retroexcavadora",
 
   // Correo de contacto (opcional). Déjalo vacío "" si no quieres mostrarlo.
   email: "",
